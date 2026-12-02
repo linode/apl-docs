@@ -22,7 +22,6 @@ sidebar_label: Lab Prerequisites
 | Scan running containers for vulnerabilities | Prometheus, Grafana, Trivy Operator |
 | View container logs                         | Loki, Grafana                       |
 | Tracing with Open Telemetry                 | Loki, Otel, Tempo                   |
-| Create a RabbitMQ cluster                   | RabbitMQ                            |
 
 :::info
 For the [Tracing with Open Telemetry](use-otel.md) Lab, tracing needs to be configured in the `Istio` and `Nginx Ingress` apps.

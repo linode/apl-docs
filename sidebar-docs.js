@@ -45,7 +45,6 @@ module.exports = {
           "get-started/labs/create-netpols",
           "get-started/labs/use-otel",
           "get-started/labs/canary-deployment",
-          "get-started/labs/create-rabbitmq-cluster",
         ],
       },
     ],

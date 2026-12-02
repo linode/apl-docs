@@ -34,10 +34,6 @@ The `postgresql-cluster` Helm chart can be used to create a cloudnativepg Postgr
 
 The `redis-cluster` Helm chart can be used to create a Redis master-replica cluster.
 
-### rabbitmq-cluster
-
-The `rabbitmq-cluster` Helm chart can be used to create a RabbitMQ cluster.
-
 ## Using the Catalog
 
 1. Click on `Catalog` in the left menu.

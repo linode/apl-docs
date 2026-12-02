@@ -79,5 +79,3 @@ Welcome to the Akamai App Platform labs! We recommend reviewing these labs to le
 ### [Tracing with OpenTelemetry](use-otel.md)
 
 ### [Canary Deployments](canary-deployment.md)
-
-### [Create a RabbitMQ cluster](create-rabbitmq-cluster.md)
